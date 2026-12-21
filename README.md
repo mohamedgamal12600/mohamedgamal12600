@@ -2,6 +2,8 @@
 
 MIS student in Cairo (2023–2027) building mobile apps with Flutter and Dart, with six months of professional AI data annotation behind me, including LiDAR point-cloud work for autonomous-driving data.
 
+![Flutter](https://img.shields.io/badge/Flutter-0F7F6C?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0F7F6C?style=flat-square&logo=dart&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-0F7F6C?style=flat-square&logo=firebase&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-0F7F6C?style=flat-square&logo=json&logoColor=white) ![Python](https://img.shields.io/badge/Python-0F7F6C?style=flat-square&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-0F7F6C?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-0F7F6C?style=flat-square&logo=github&logoColor=white) ![Azure AI Fundamentals](https://img.shields.io/badge/Azure%20AI%20Fundamentals-0F7F6C?style=flat-square&logo=microsoftazure&logoColor=white)
+
 I'm looking for a junior Flutter or mobile developer role, or an internship. I'm available full-time, part-time or as a contractor, on-site in Cairo or fully remote.
 
 ## What I work with
